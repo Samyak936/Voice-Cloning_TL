@@ -1,3 +1,5 @@
+#This script is just for analysis of my audio without applying any stft
+
 import librosa
 import numpy as np
 import matplotlib.pyplot as plt
